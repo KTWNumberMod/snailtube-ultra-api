@@ -20,7 +20,7 @@ type VideoRow = {
 
 function readPositiveInteger(value: unknown, fallback: number): number | null {
   if (value === undefined) return fallback;
-  if (typeof value !== "string" || !/^[1-9]\\d*$/.test(value)) return null;
+  if (typeof value !== "string" || !/^[1-9]\d*$/.test(value)) return null;
   const parsed = Number(value);
   return Number.isSafeInteger(parsed) ? parsed : null;
 }
